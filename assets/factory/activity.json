@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "owner": "tomasmark79",
-  "start": "2026-10-31",
-  "end": "2026-11-29",
+  "start": "2026-11-01",
+  "end": "2026-11-30",
   "metric": "indexed authored commits in public owned repositories",
-  "total_commits": 201,
+  "total_commits": 212,
   "repositories": [
     {
       "name": "nixberry",
-      "commits": 103
+      "commits": 120
     },
     {
       "name": "my-vision",
