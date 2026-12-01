@@ -1,5 +1,5 @@
 <!-- readme-pdf:exclude:start -->
-[![Matrix: #tomasmark79](https://img.shields.io/badge/Matrix-%23tomasmark79-0DBD8B?logo=matrix&logoColor=white)](https://matrix.to/#/#tomasmark79:matrix.org) ![Profile views](https://komarev.com/ghpvc/?username=tomasmark79)
+[![Matrix: #tomasmark79](https://img.shields.io/badge/Matrix-%23tomasmark79-0DBD8B?logo=matrix&logoColor=white)](https://matrix.to/#/#tomasmark79:matrix.org)
 <!-- readme-pdf:exclude:end -->
 
 - [**NixBerry**](https://github.com/tomasmark79/nixberry) [![GitHub](assets/github.svg)](https://github.com/tomasmark79/nixberry) — distribute NixOS across different environments 
