@@ -1,3 +1,5 @@
+[![Matrix: #tomasmark79](https://img.shields.io/badge/Matrix-%23tomasmark79-0DBD8B?logo=matrix&logoColor=white)](https://matrix.to/#/#tomasmark79:matrix.org)
+
 ## GNOME extensions
 
 - **Keyboard Informer** [![GitHub](assets/github.svg)](https://github.com/tomasmark79/kbd-informer) [6517↓](https://extensions.gnome.org/extension/8500/keyboard-informer/) — Shows active keyboard modifiers in the top panel and on-screen notifications when lock keys change state.
@@ -24,7 +26,6 @@ Start with the Translation API README to install Ollama, download the model, and
 
 - **NixBerry** [![GitHub](assets/github.svg)](https://github.com/tomasmark79/nixberry) — Build and manage NixOS servers from declarative configuration.
   - [My NixOS Lab Server Overview](https://grafana.digitalspace.name/public-dashboards/41837e7f140f40bcbfc02b6d54ae8f03).
-  - Join the [Matrix channel](https://matrix.to/#/#nixberry:matrix.org).
 - **Outsource** [![GitHub](assets/github.svg)](https://github.com/tomasmark79/outsource) — A simple wizard for creating RDP, SSH, and virt-viewer launchers in GNOME.
 
 ## Development
