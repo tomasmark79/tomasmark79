@@ -1,5 +1,9 @@
 [![Matrix: #tomasmark79](https://img.shields.io/badge/Matrix-%23tomasmark79-0DBD8B?logo=matrix&logoColor=white)](https://matrix.to/#/#tomasmark79:matrix.org)
 
+<!-- readme-pdf:exclude:start -->
+![Profile views](https://komarev.com/ghpvc/?username=tomasmark79)
+<!-- readme-pdf:exclude:end -->
+
 ## GNOME extensions
 
 - **Keyboard Informer** [![GitHub](assets/github.svg)](https://github.com/tomasmark79/kbd-informer) [6517↓](https://extensions.gnome.org/extension/8500/keyboard-informer/) — Shows active keyboard modifiers in the top panel and on-screen notifications when lock keys change state.
@@ -45,6 +49,4 @@ Start with the Translation API README to install Ollama, download the model, and
   <img alt="The package workshop — my most active public projects over the last 30 days" src="assets/factory/workshop.svg" width="100%" />
 </picture>
 </p>
-
-![Profile views](https://komarev.com/ghpvc/?username=tomasmark79)
 <!-- readme-pdf:exclude:end -->
