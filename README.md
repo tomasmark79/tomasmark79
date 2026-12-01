@@ -3,9 +3,9 @@
 <!-- readme-pdf:exclude:end -->
 
 - [**NixBerry**](https://github.com/tomasmark79/nixberry) [![GitHub](assets/github.svg)](https://github.com/tomasmark79/nixberry) — Builds and manages NixOS across platforms.
-- [**SafeData**](https://github.com/tomasmark79/safedata) [![GitHub](assets/github.svg)](https://github.com/tomasmark79/safedata) — Advanced backup script for Linux.
 - [**NixonCpp**](https://github.com/tomasmark79/nixoncpp) [![GitHub](assets/github.svg)](https://github.com/tomasmark79/nixoncpp) — Starting point for C++20 and newer.
 - [**eMCx**](https://github.com/tomasmark79/emcx) [![GitHub](assets/github.svg)](https://github.com/tomasmark79/emcx) — Midnight Commander on steroids.
+- [**SafeData**](https://github.com/tomasmark79/safedata) [![GitHub](assets/github.svg)](https://github.com/tomasmark79/safedata) — Advanced backup script for Linux.
 - [**Keyboard Informer**](https://extensions.gnome.org/extension/8500/keyboard-informer/) [![GitHub](assets/github.svg)](https://github.com/tomasmark79/kbd-informer) [6517↓](https://extensions.gnome.org/extension/8500/keyboard-informer/) — Shows active modifier keys in GNOME.
 - [**Blur Wallpaper**](https://extensions.gnome.org/extension/9556/blur-wallpaper-with-adjustable-intensity/) [![GitHub](assets/github.svg)](https://github.com/tomasmark79/blur-wallpaper) [1577↓](https://extensions.gnome.org/extension/9556/blur-wallpaper-with-adjustable-intensity/) — Blurs the wallpaper and Activities overview in GNOME.
 - [**My Vision**](https://extensions.gnome.org/extension/9014/my-vision/) [![GitHub](assets/github.svg)](https://github.com/tomasmark79/my-vision) [533↓](https://extensions.gnome.org/extension/9014/my-vision/) — Saves monitor configurations in GNOME.
