@@ -2,7 +2,7 @@
 [![Matrix: #tomasmark79](https://img.shields.io/badge/Matrix-%23tomasmark79-0DBD8B?logo=matrix&logoColor=white)](https://matrix.to/#/#tomasmark79:matrix.org) ![Profile views](https://komarev.com/ghpvc/?username=tomasmark79)
 <!-- readme-pdf:exclude:end -->
 
-- [**NixBerry**](https://github.com/tomasmark79/nixberry) [![GitHub](assets/github.svg)](https://github.com/tomasmark79/nixberry) — ✈️ distribute NixOS across different environments 
+- [**NixBerry**](https://github.com/tomasmark79/nixberry) [![GitHub](assets/github.svg)](https://github.com/tomasmark79/nixberry) — distribute NixOS across different environments 
 - [**SafeData**](https://github.com/tomasmark79/safedata) [![GitHub](assets/github.svg)](https://github.com/tomasmark79/safedata) — an advanced backup script for linux
 - [**NixonCpp**](https://github.com/tomasmark79/NixonCpp) [![GitHub](assets/github.svg)](https://github.com/tomasmark79/NixonCpp) — a starting point for C++20 + projects
 - [**eMCx**](https://github.com/tomasmark79/emcx) [![GitHub](assets/github.svg)](https://github.com/tomasmark79/emcx) — Midnight Commander on steroids
