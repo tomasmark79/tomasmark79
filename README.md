@@ -2,6 +2,7 @@
 [![Matrix: #tomasmark79](https://img.shields.io/badge/Matrix-%23tomasmark79-0DBD8B?logo=matrix&logoColor=white)](https://matrix.to/#/#tomasmark79:matrix.org)
 <!-- readme-pdf:exclude:end -->
 
+- [**Jobway.cz**](https://jobway.cz) — Czech job aggregator offering extended ways to search for employment opportunities.
 - [**NixBerry**](https://github.com/tomasmark79/nixberry) [![GitHub](assets/github.svg)](https://github.com/tomasmark79/nixberry) — Builds and manages NixOS across platforms.
 - [**NixonCpp**](https://github.com/tomasmark79/nixoncpp) [![GitHub](assets/github.svg)](https://github.com/tomasmark79/nixoncpp) — Starting point for C++20 and newer.
 - [**eMCx**](https://github.com/tomasmark79/emcx) [![GitHub](assets/github.svg)](https://github.com/tomasmark79/emcx) — Midnight Commander on steroids.
