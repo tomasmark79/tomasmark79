@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "owner": "tomasmark79",
-  "start": "2026-11-05",
-  "end": "2026-12-04",
+  "start": "2026-11-06",
+  "end": "2026-12-05",
   "metric": "indexed authored commits in public owned repositories",
-  "total_commits": 265,
+  "total_commits": 275,
   "repositories": [
     {
       "name": "nixberry",
-      "commits": 180
+      "commits": 182
     },
     {
       "name": "my-vision",
@@ -23,8 +23,8 @@
       "commits": 14
     },
     {
-      "name": "AILivingMaze",
-      "commits": 7
+      "name": "speech-to-text",
+      "commits": 8
     }
   ]
 }
