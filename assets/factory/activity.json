@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "owner": "tomasmark79",
-  "start": "2026-11-13",
-  "end": "2026-12-12",
+  "start": "2026-11-14",
+  "end": "2026-12-13",
   "metric": "indexed authored commits in public owned repositories",
-  "total_commits": 207,
+  "total_commits": 202,
   "repositories": [
     {
       "name": "nixberry",
-      "commits": 138
+      "commits": 133
     },
     {
       "name": "MuTheChords",
