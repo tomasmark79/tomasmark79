@@ -2,8 +2,8 @@ Dosavadní zkušenosti
 
 Vývoj software
 - Praktické zkušenosti s vývojem různorodých softwarových projektů
-- Využití AI při návrhu, implementace, testování, ladění a dokumentace
-- Vývoj doplňků pro prostředí GNOME
+- Aktivní využití AI a AI agentů při návrhu, implementaci, testování, ladění a dokumentaci
+- Vývoj doplňků pro prostředí GNOME a Noctalia
 - Vývoj software pro embedded zařízení
 - Návrh a realizace praktických technických řešení
 
@@ -23,6 +23,6 @@ Automatizace a technická řešení
 
 Další odborné činnosti
 - Skladové hospodářství a logistika
-- Praktické využití AI při řešení technických úloh
+- Praktické využití AI a AI agentů při řešení technických úloh
 - Sdílení technických zkušeností a znalostí
 - Pomoc studentům při řešení odborných IT problémů

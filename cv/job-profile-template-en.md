@@ -1,0 +1,129 @@
+# Candidate Profile — Tomáš Mark
+
+**Target Roles:** IT Systems Administrator | Infrastructure & Automation Engineer | Software Developer (Linux / C++ / Scripting)  
+**Location:** Mníšek pod Brdy, Czech Republic (EU) — Timezone: CET / CEST (UTC+1/+2)  
+**Work Authorization:** EU Citizen (eligible to work across the EU and remotely for international clients)  
+**Languages:** Czech (Native), English (B1 — Intermediate)  
+**Engagement Type:** `[Full-time / B2B Contract / Remote / Hybrid — update as needed]`  
+**Availability / Notice Period:** `[Immediate / X weeks — update as needed]`  
+**Expected Rate / Salary:** `[Optional — update per role]`  
+
+**Contact & Links:**  
+- **Email:** tomas@digitalspace.name  
+- **Phone:** +420 731 122 800  
+- **Portfolio:** https://tomas.digitalspace.name  
+- **GitHub:** https://github.com/tomasmark79  
+
+---
+
+## Professional Summary
+
+Versatile IT Administrator, Software Developer, and Automation Engineer with 20+ years of hands-on experience across enterprise IT infrastructure, Linux and Windows administration, software development, and workflow automation. Experienced in managing datacenter VM reconstructions, application migrations, and L1/L2 infrastructure operations (including Daimler Truck ČR and BBH Law Firm), as well as building open-source Linux tools, C++20+ applications, API integrations, and desktop extensions for GNOME and Noctalia. Combines practical system-level troubleshooting with modern AI-assisted software engineering and active use of AI agents.
+
+---
+
+## Core Competencies & Experience
+
+### Software Development
+- Practical experience designing, building, and maintaining diverse software projects across desktop, server, and CLI environments
+- Active use of AI agents and agentic workflows throughout the software lifecycle — architecture design, implementation, testing, debugging, and technical documentation
+- Development of desktop extensions and plugins for **GNOME** (9,000+ combined downloads on extensions.gnome.org) and **Noctalia**
+- Software development for embedded devices and cross-platform C++20+ projects
+- Design and delivery of practical technical solutions, including API integrations, local LLM/Ollama services, audio plugins (VST3/CLAP), VBA reporting tools, and relational database modules
+
+### Linux & Infrastructure Administration
+- Administration, configuration, and automation of Linux systems (including declarative infrastructure with NixOS)
+- Infrastructure automation and elimination of repetitive operational tasks
+- Integration of heterogeneous systems, services, and APIs
+- Solid practical experience in enterprise Microsoft / Windows environments (L1/L2 support, MS Office, Windows infrastructure)
+- Server auditing, VM reconstruction in datacenters, application migrations, diagnostics, and root-cause troubleshooting
+
+### Automation & Technical Solutions
+- Workflow and operational process automation (backup tooling, scripting, deployment helpers)
+- Simplifying and optimizing technical processes and improving end-user experience
+- Testing, debugging, verification, and quality assurance
+- Authoring clear technical documentation and operational runbooks
+- Industrial hardware and thermal printing hardware/software administration
+
+### Additional Professional Background
+- Warehouse management, logistics operations, and claims evaluation (Amazon, EPT Connector)
+- Practical application of AI and AI agents for solving complex technical and engineering tasks
+- Knowledge sharing, technical mentoring, and helping students resolve IT and programming challenges
+
+---
+
+## Technical Skills (Keyword Summary)
+
+- **Operating Systems & Infrastructure:** Linux, NixOS, Windows (Client/Server), Virtual Machines (VM Reconstruction), Datacenter & Application Migrations, Server Auditing, L1/L2 IT Support, Red Hat OpenShift (DO101 training)
+- **Programming & Scripting:** C++ (C++20+), JavaScript, Bash / Shell Scripting, Python, VBA (MS Office), SQL / Relational Databases
+- **Desktop & Ecosystem:** GNOME Shell Extensions, Noctalia, Embedded Software, VST3 / CLAP Audio Plugins
+- **Automation, AI & Tools:** Git, GitHub, REST API Integration, AI Agents & AI-Assisted Development, Ollama / Local LLM Integration, Backup Automation, UML, GoF Design Patterns, SOLID Principles, Praetor IS, Industrial & Thermal Printing Systems
+
+---
+
+## Work Experience Summary
+
+- **2024 – Present | Independent IT Specialist & Software Developer**  
+  Software development, testing, and documentation with active use of AI agents. Process automation, API integration, server auditing and reconstruction, and open-source Linux/desktop tooling.
+- **2022 – 2023 | IT Administrator — Daimler Truck ČR (Prague)**  
+  Supported local IT projects managed by the parent company. Managed application projects and coordinated application and infrastructure migrations, including VM server reconstruction in datacenters.
+- **2018 – 2021 | IT Administrator — BBH Law Firm (Prague)**  
+  Managed local predominantly Windows infrastructure (L1/L2). Supported the migration project from a legacy information system to the new Praetor platform.
+- **2017 – 2018 | Claims Specialist — Amazon (Dobrovíz)**  
+  Evaluated and processed customer/operational claims in a high-volume logistics environment.
+- **2009 – 2016 | IT Technician — EPT Connector (Svatava)**  
+  Administered local Windows infrastructure (L1/L2). Developed and maintained VBA reporting tools for MS Office; managed industrial manufacturing hardware, software, and thermal printing systems.
+- **2001 – 2009 | Independent IT Specialist**  
+  Sales, custom software development, and hardware/software servicing.
+- **1999 – 2002 | Warehouse Operator / Warehouse Lead — EPT Connector (Habartov)**  
+  Managed end-to-end warehouse operations and developed a relational database module for tracking home-based workers.
+
+---
+
+## Selected Open-Source Projects
+
+- **NixBerry** (`github.com/tomasmark79/nixberry`) — Builds and manages NixOS across platforms
+- **NixonCpp** (`github.com/tomasmark79/nixoncpp`) — Modern C++20+ project starter template
+- **eMCx** (`github.com/tomasmark79/emcx`) — Enhanced Midnight Commander tooling
+- **SafeData** (`github.com/tomasmark79/safedata`) — Advanced backup automation script for Linux
+- **GNOME Extensions** (`Keyboard Informer`, `Blur Wallpaper`, `My Vision`, `Window Shuffle`, `TranslatePlace`) — Published desktop extensions with 9,000+ total downloads
+- **Translation API & WebTranslatePlace** (`github.com/tomasmark79/translation-api`) — Ollama-powered local translation server and browser/email integration
+- **MuTheChords** (`github.com/tomasmark79/MuTheChords`) — Music theory chord generator for VST3 and CLAP
+
+---
+
+## Certifications & Technical Training
+
+- **GoF Design Patterns** — itnetwork.cz (2025)
+- **JavaScript Fundamentals** — itnetwork.cz (2024)
+- **UML Modeling** — itnetwork.cz (2024)
+- **Software Design Best Practices (SOLID, SRP, SoC)** — itnetwork.cz (2024)
+- **Object-Oriented Programming in C++ & C++ Fundamentals** — itnetwork.cz (2024)
+- **Introduction to OpenShift Applications (DO101)** — Red Hat (2020)
+- **Practical Microsoft Excel** — VUJO s.r.o. (2010)
+
+---
+
+## Quick Copy-Paste Reply for Recruiters (Email / LinkedIn / WhatsApp)
+
+```text
+Hi [Recruiter Name],
+
+Thank you for reaching out regarding the [Job Title] opportunity. Here is a quick summary of my profile:
+
+- Name: Tomáš Mark
+- Location: Czech Republic (CET/CEST, EU Citizen)
+- Languages: Czech (Native), English (B1)
+- Core Focus: Linux & Windows IT Administration, Infrastructure & Automation, Software Development (C++20+, JS, Bash, Python, API integrations, GNOME/Noctalia extensions, AI agents & AI-assisted engineering)
+- Experience: 20+ years across IT administration (Daimler Truck ČR, BBH Law Firm, EPT Connector), datacenter VM/app migrations, automation, and software development
+- Availability: [Immediate / X weeks]
+- Preferred Engagement: [Remote / Hybrid / Full-time / B2B Contract]
+- Expected Rate / Salary: [Amount + Currency]
+- GitHub / Portfolio: https://github.com/tomasmark79 | https://tomas.digitalspace.name
+
+Please feel free to share the full job description, rate/salary range, and contract details. I would be happy to discuss how my experience fits the role.
+
+Best regards,
+Tomáš Mark
++420 731 122 800 | tomas@digitalspace.name
+```
