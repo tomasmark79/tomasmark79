@@ -18,7 +18,7 @@
 
 ## Professional Summary
 
-Versatile IT Administrator, Software Developer, and Automation Engineer with 20+ years of hands-on experience across enterprise IT infrastructure, Linux and Windows administration, software development, and workflow automation. Experienced in managing datacenter VM reconstructions, application migrations, and L1/L2 infrastructure operations (including Daimler Truck ČR and BBH Law Firm), as well as building open-source Linux tools, C++20+ applications, API integrations, and desktop extensions for GNOME and Noctalia. Combines practical system-level troubleshooting with modern AI-assisted software engineering and active use of AI agents.
+Versatile IT Administrator, Software Developer, and Automation Engineer with 20+ years of hands-on experience across enterprise IT infrastructure, Linux and Windows administration, software development, and workflow automation. Experienced in managing datacenter VM reconstructions, application migrations, and L1/L2 infrastructure operations (including Daimler Truck ČR and BBH Law Firm), designing and operating embedded Linux solutions for network, hosting, and monitoring infrastructure (NixOS, Prometheus, Grafana, ISPConfig), as well as building open-source Linux tools, C++20+ applications, API integrations, and desktop extensions for GNOME and Noctalia. Combines practical system-level troubleshooting with modern AI-assisted software engineering and active use of AI agents.
 
 ---
 
@@ -33,6 +33,9 @@ Versatile IT Administrator, Software Developer, and Automation Engineer with 20+
 
 ### Linux & Infrastructure Administration
 - Administration, configuration, and automation of Linux systems (including declarative infrastructure with NixOS)
+- Design and operation of a comprehensive embedded Linux solution for managing network resources, infrastructure, and services — gateway/routing, DNS/DHCP, WireGuard VPN, HTTPS reverse proxying, `systemd-nspawn` containers, and automated backups with tested recovery procedures
+- Infrastructure monitoring, observability, and alerting using **Prometheus** and **Grafana** (custom dashboards, alert rules, notifications)
+- Web, mail, DNS, and SSL/TLS hosting administration via **ISPConfig** (including Postfix/TLS hardening and containerized deployments)
 - Infrastructure automation and elimination of repetitive operational tasks
 - Integration of heterogeneous systems, services, and APIs
 - Solid practical experience in enterprise Microsoft / Windows environments (L1/L2 support, MS Office, Windows infrastructure)
@@ -54,7 +57,8 @@ Versatile IT Administrator, Software Developer, and Automation Engineer with 20+
 
 ## Technical Skills (Keyword Summary)
 
-- **Operating Systems & Infrastructure:** Linux, NixOS, Windows (Client/Server), Virtual Machines (VM Reconstruction), Datacenter & Application Migrations, Server Auditing, L1/L2 IT Support
+- **Operating Systems & Infrastructure:** Linux, NixOS, Embedded Linux (ARM / Raspberry Pi), Windows (Client/Server), `systemd-nspawn` Containers, Virtual Machines (VM Reconstruction), Datacenter & Application Migrations, Server Auditing, L1/L2 IT Support
+- **Networking, Monitoring & Hosting:** Prometheus, Grafana (Dashboards & Alerting), ISPConfig, WireGuard VPN, DNS / DHCP, HTTPS Reverse Proxy, Network Diagnostics (`tcpdump`, `mtr`, `dig`, `iperf3`), Automated Backups & Disaster Recovery
 - **Programming & Scripting:** C++ (C++20+), JavaScript, Bash / Shell Scripting, Python, VBA (MS Office), SQL / Relational Databases
 - **Desktop & Ecosystem:** GNOME Shell Extensions, Noctalia, Embedded Software, VST3 / CLAP Audio Plugins
 - **Automation, AI & Tools:** Git, GitHub, REST API Integration, AI Agents & AI-Assisted Development, Ollama / Local LLM Integration, Backup Automation, UML, GoF Design Patterns, SOLID Principles, Praetor IS, Industrial & Thermal Printing Systems
@@ -80,8 +84,9 @@ Versatile IT Administrator, Software Developer, and Automation Engineer with 20+
 
 ---
 
-## Selected Open-Source Projects
+## Selected Projects & Infrastructure Solutions
 
+- **Embedded Network & Infrastructure Appliance (NixOS / ARM)** — Comprehensive self-hosted embedded solution for managing network resources, configuration, and infrastructure services: gateway/DNS/DHCP, WireGuard VPN, HTTPS proxying, containerized **ISPConfig** web/mail hosting, **Prometheus** & **Grafana** monitoring/alerting, and automated backups
 - **NixBerry** (`github.com/tomasmark79/nixberry`) — Builds and manages NixOS across platforms
 - **NixonCpp** (`github.com/tomasmark79/nixoncpp`) — Modern C++20+ project starter template
 - **eMCx** (`github.com/tomasmark79/emcx`) — Enhanced Midnight Commander tooling
@@ -101,29 +106,3 @@ Versatile IT Administrator, Software Developer, and Automation Engineer with 20+
 - **Object-Oriented Programming in C++ & C++ Fundamentals** — itnetwork.cz (2024)
 - **Introduction to OpenShift Applications (DO101)** — Red Hat (2020)
 - **Practical Microsoft Excel** — VUJO s.r.o. (2010)
-
----
-
-## Quick Copy-Paste Reply for Recruiters (Email / LinkedIn / WhatsApp)
-
-```text
-Hi [Recruiter Name],
-
-Thank you for reaching out regarding the [Job Title] opportunity. Here is a quick summary of my profile:
-
-- Name: Tomáš Mark
-- Location: Czech Republic (CET/CEST, EU Citizen)
-- Languages: Czech (Native), English (B1)
-- Core Focus: Linux & Windows IT Administration, Infrastructure & Automation, Software Development (C++20+, JS, Bash, Python, API integrations, GNOME/Noctalia extensions, AI agents & AI-assisted engineering)
-- Experience: 20+ years across IT administration (Daimler Truck ČR, BBH Law Firm, EPT Connector), datacenter VM/app migrations, automation, and software development
-- Availability: [Immediate / X weeks]
-- Preferred Engagement: [Remote / Hybrid / Full-time / B2B Contract]
-- Expected Rate / Salary: [Amount + Currency]
-- GitHub / Portfolio: https://github.com/tomasmark79 | https://tomas.digitalspace.name
-
-Please feel free to share the full job description, rate/salary range, and contract details. I would be happy to discuss how my experience fits the role.
-
-Best regards,
-Tomáš Mark
-+420 731 122 800 | tomas@digitalspace.name
-```
