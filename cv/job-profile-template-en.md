@@ -54,7 +54,7 @@ Versatile IT Administrator, Software Developer, and Automation Engineer with 20+
 
 ## Technical Skills (Keyword Summary)
 
-- **Operating Systems & Infrastructure:** Linux, NixOS, Windows (Client/Server), Virtual Machines (VM Reconstruction), Datacenter & Application Migrations, Server Auditing, L1/L2 IT Support, Red Hat OpenShift (DO101 training)
+- **Operating Systems & Infrastructure:** Linux, NixOS, Windows (Client/Server), Virtual Machines (VM Reconstruction), Datacenter & Application Migrations, Server Auditing, L1/L2 IT Support
 - **Programming & Scripting:** C++ (C++20+), JavaScript, Bash / Shell Scripting, Python, VBA (MS Office), SQL / Relational Databases
 - **Desktop & Ecosystem:** GNOME Shell Extensions, Noctalia, Embedded Software, VST3 / CLAP Audio Plugins
 - **Automation, AI & Tools:** Git, GitHub, REST API Integration, AI Agents & AI-Assisted Development, Ollama / Local LLM Integration, Backup Automation, UML, GoF Design Patterns, SOLID Principles, Praetor IS, Industrial & Thermal Printing Systems
