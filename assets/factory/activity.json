@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "owner": "tomasmark79",
-  "start": "2026-11-16",
-  "end": "2026-12-15",
+  "start": "2026-11-17",
+  "end": "2026-12-16",
   "metric": "indexed authored commits in public owned repositories",
-  "total_commits": 195,
+  "total_commits": 190,
   "repositories": [
     {
       "name": "nixberry",
@@ -15,16 +15,16 @@
       "commits": 12
     },
     {
-      "name": "MuTheChords",
-      "commits": 11
-    },
-    {
       "name": "speech-to-text",
       "commits": 8
     },
     {
       "name": "AILivingMaze",
       "commits": 7
+    },
+    {
+      "name": "MuTheChords",
+      "commits": 6
     }
   ]
 }
