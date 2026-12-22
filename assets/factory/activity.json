@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "owner": "tomasmark79",
-  "start": "2026-11-22",
-  "end": "2026-12-21",
+  "start": "2026-11-23",
+  "end": "2026-12-22",
   "metric": "indexed authored commits in public owned repositories",
-  "total_commits": 143,
+  "total_commits": 130,
   "repositories": [
     {
       "name": "nixberry",
-      "commits": 117
+      "commits": 104
     },
     {
       "name": "nixoncpp",
