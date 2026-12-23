@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "owner": "tomasmark79",
-  "start": "2026-11-23",
-  "end": "2026-12-22",
+  "start": "2026-11-24",
+  "end": "2026-12-23",
   "metric": "indexed authored commits in public owned repositories",
   "total_commits": 130,
   "repositories": [
