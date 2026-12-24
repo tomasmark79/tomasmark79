@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "owner": "tomasmark79",
-  "start": "2026-11-24",
-  "end": "2026-12-23",
+  "start": "2026-11-25",
+  "end": "2026-12-24",
   "metric": "indexed authored commits in public owned repositories",
-  "total_commits": 130,
+  "total_commits": 123,
   "repositories": [
     {
       "name": "nixberry",
@@ -15,15 +15,15 @@
       "commits": 12
     },
     {
-      "name": "AILivingMaze",
-      "commits": 7
-    },
-    {
       "name": "speech-to-text",
       "commits": 7
     },
     {
       "name": "xdg-desktop-portal-umbriel",
+      "commits": 0
+    },
+    {
+      "name": "winit",
       "commits": 0
     }
   ]
