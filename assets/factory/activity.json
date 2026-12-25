@@ -1,14 +1,18 @@
 {
   "schema_version": 1,
   "owner": "tomasmark79",
-  "start": "2026-11-25",
-  "end": "2026-12-24",
+  "start": "2026-11-26",
+  "end": "2026-12-25",
   "metric": "indexed authored commits in public owned repositories",
-  "total_commits": 123,
+  "total_commits": 144,
   "repositories": [
     {
       "name": "nixberry",
       "commits": 104
+    },
+    {
+      "name": "auto-layout",
+      "commits": 21
     },
     {
       "name": "nixoncpp",
@@ -20,10 +24,6 @@
     },
     {
       "name": "xdg-desktop-portal-umbriel",
-      "commits": 0
-    },
-    {
-      "name": "winit",
       "commits": 0
     }
   ]
