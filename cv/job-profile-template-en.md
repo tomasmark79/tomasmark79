@@ -59,9 +59,9 @@ Versatile IT Administrator, Software Developer, and Automation Engineer with 20+
 
 - **Operating Systems & Infrastructure:** Linux (NixOS, Debian, Fedora), Embedded Linux (ARM / Raspberry Pi), Windows (Client/Server), `systemd` / `systemd-nspawn` Containers, Docker & Docker Compose, Virtual Machines (VM Reconstruction), Datacenter & Application Migrations, Server Auditing, L1/L2 IT Support
 - **Networking, Monitoring & Hosting:** Prometheus, Grafana (Dashboards & Alerting), ISPConfig, WireGuard VPN, AdGuard / DNS / DHCP, HTTPS Reverse Proxy, Postfix / TLS Mail Hardening, Network & System Diagnostics (`tcpdump`, `mtr`, `dig`, `iperf3`, `ethtool`, `iostat`, `smartctl`), Snapshot-Based Backups & Disaster Recovery
-- **Programming & Scripting:** C++ (C++20+), C, Python, JavaScript / TypeScript, Nix (Flakes), Bash / Shell Scripting, PowerShell, VBA (MS Office), SQL / Relational Databases
+- **Programming & Scripting:** C++ (C++20+), C, Python, JavaScript / TypeScript, Luau, Nix (Flakes), Bash / Shell Scripting, PowerShell, VBA (MS Office), SQL / Relational Databases
 - **Build Systems, CI/CD & Quality:** Nix Flakes, CMake, Meson, Make, Git, GitHub Actions (CI/CD), Playwright (E2E Testing), ESLint / Prettier
-- **Desktop, Web & Ecosystem:** GNOME Shell Extensions (GJS / GTK), Noctalia (QML), Browser & Email Extensions (WebExtensions API), Embedded / Hardware (Raspberry Pi, e-Ink / SPI / GPIO, Network Boot), Audio Plugins (JUCE, VST3, CLAP), Web (HTML5, CSS3, Tailwind CSS, Vite)
+- **Desktop, Web & Ecosystem:** GNOME Shell Extensions (GJS / GTK), Noctalia (Luau), Browser & Email Extensions (WebExtensions API), Embedded / Hardware (Raspberry Pi, e-Ink / SPI / GPIO, Network Boot), Audio Plugins (JUCE, VST3, CLAP), Web (HTML5, CSS3, Tailwind CSS, Vite)
 - **Automation, AI & Integrations:** AI Agents & Agentic Workflows, MCP (Model Context Protocol), Ollama / Local LLMs (`llama.cpp`), REST & Async API Integrations, Discord / Matrix Bots, TTS / Speech-to-Text Tooling, UML, GoF Design Patterns, SOLID Principles, Praetor IS, Industrial & Thermal Printing Systems
 - **Additional Technologies (Hands-On Project Exposure):** Rust (Cargo), PHP (Laravel / Livewire), Kotlin & Java (Android Apps / Widgets, Gradle), React, Electron, Emscripten / WebAssembly, OSRM Routing Backend, Security & Port Auditing
 
