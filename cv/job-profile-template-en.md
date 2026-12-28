@@ -1,7 +1,7 @@
 # Candidate Profile — Tomáš Mark
 
 **Target Roles:** IT Systems Administrator | Infrastructure & Automation Engineer | Software Developer (Linux / C++ / Scripting)  
-**Location:** Mníšek pod Brdy, Czech Republic (EU) — Timezone: CET / CEST (UTC+1/+2)  
+**Location:** Mníšek pod Brdy, Praha-západ, Czech Republic (EU) — Timezone: CET / CEST (UTC+1/+2)  
 **Work Authorization:** EU Citizen (eligible to work across the EU and remotely for international clients)  
 **Languages:** Czech (Native), English (B1 — Intermediate)  
 **Engagement Type:** `[Full-time / B2B Contract / Remote / Hybrid — update as needed]`  
@@ -70,32 +70,19 @@ Versatile IT Administrator, Software Developer, and Automation Engineer with 20+
 ## Work Experience Summary
 
 - **2024 – Present | Independent IT Specialist & Software Developer**  
-  Software development, testing, and documentation with active use of AI agents. Process automation, API integration, server auditing and reconstruction, and open-source Linux/desktop tooling.
+  Software development, testing, and documentation (both traditional pre-AI engineering and active use of AI agents). Process automation, API integration, server auditing and reconstruction, open-source Linux/desktop tooling, occasional participation in IT projects, and continuous study of emerging technologies including AI.
 - **2022 – 2023 | IT Administrator — Daimler Truck ČR (Prague)**  
-  Supported local IT projects managed by the parent company. Managed application projects and coordinated application and infrastructure migrations, including VM server reconstruction in datacenters.
+  Supported local IT projects managed by the parent company. Managed application projects and coordinated application and infrastructure migrations, including VM server reconstruction in datacenters. Comprehensive collaboration across the full IT infrastructure spectrum.
 - **2018 – 2021 | IT Administrator — BBH Law Firm (Prague)**  
-  Managed local predominantly Windows infrastructure (L1/L2). Supported the migration project from a legacy information system to the new Praetor platform.
+  Managed local predominantly Windows infrastructure (L1/L2). Supported the migration project from a legacy information system to the new Praetor platform. Administered the phone system (PBX) and endpoint devices, provided user support to colleagues, and handled IT security.
 - **2017 – 2018 | Claims Specialist — Amazon (Dobrovíz)**  
-  Evaluated and processed customer/operational claims in a high-volume logistics environment.
+  Evaluated customer and operational claims, sorted and classified returned/claimed products, and handled claims-related administration in a high-volume logistics environment.
 - **2009 – 2016 | IT Technician — EPT Connector (Svatava)**  
-  Administered local Windows infrastructure (L1/L2). Developed and maintained VBA reporting tools for MS Office; managed industrial manufacturing hardware, software, and thermal printing systems.
+  Administered local Windows infrastructure (L1/L2). Developed and maintained VBA reporting tools for Microsoft Office. Managed thermal printing equipment, production floor terminals, and configuration of required manufacturing devices.
 - **2001 – 2009 | Independent IT Specialist**  
-  Sales, custom software development, and hardware/software servicing.
+  Sales, custom software development, and hardware/software servicing, including servicing of computer hardware and mobile technologies.
 - **1999 – 2002 | Warehouse Operator / Warehouse Lead — EPT Connector (Habartov)**  
-  Managed end-to-end warehouse operations and developed a relational database module for tracking home-based workers.
-
----
-
-## Selected Projects & Infrastructure Solutions
-
-- **Embedded Network & Infrastructure Appliance (NixOS / ARM)** — Comprehensive self-hosted embedded solution for managing network resources, configuration, and infrastructure services: gateway/DNS/DHCP, WireGuard VPN, HTTPS proxying, containerized **ISPConfig** web/mail hosting, **Prometheus** & **Grafana** monitoring/alerting, and automated backups
-- **NixBerry** (`github.com/tomasmark79/nixberry`) — Builds and manages NixOS across platforms
-- **NixonCpp** (`github.com/tomasmark79/nixoncpp`) — Modern C++20+ project starter template
-- **eMCx** (`github.com/tomasmark79/emcx`) — Enhanced Midnight Commander tooling
-- **SafeData** (`github.com/tomasmark79/safedata`) — Advanced backup automation script for Linux
-- **GNOME Extensions** (`Keyboard Informer`, `Blur Wallpaper`, `My Vision`, `Window Shuffle`, `TranslatePlace`) — Published desktop extensions with 9,000+ total downloads
-- **Translation API & WebTranslatePlace** (`github.com/tomasmark79/translation-api`) — Ollama-powered local translation server and browser/email integration
-- **MuTheChords** (`github.com/tomasmark79/MuTheChords`) — Music theory chord generator for VST3 and CLAP
+  Managed comprehensive warehouse operations and assumed responsibility for leading the warehouse. Developed a relational database software module for tracking home-based workers.
 
 ---
 
