@@ -1,9 +1,10 @@
 # Candidate Profile — Tomáš Mark
 
-**Target Roles:** IT Systems Administrator | Infrastructure & Automation Engineer | Software Developer (Linux / C++ / Scripting)  
+**Target Roles:** IT Systems Administrator | Linux & Infrastructure Engineer | Automation & AI-Assisted Software Developer  
 **Location:** Mníšek pod Brdy, Praha-západ, Czech Republic (EU) — Timezone: CET / CEST (UTC+1/+2)  
 **Work Authorization:** EU Citizen (eligible to work across the EU and remotely for international clients)  
 **Languages:** Czech (Native), English (B1 — Intermediate)  
+**Driving / Operations:** Driving License (Class B), Forklift (VZV) operating experience  
 **Engagement Type:** `[Full-time / B2B Contract / Remote / Hybrid — update as needed]`  
 **Availability / Notice Period:** `[Immediate / X weeks — update as needed]`  
 **Expected Rate / Salary:** `[Optional — update per role]`  
@@ -11,59 +12,56 @@
 **Contact & Links:**  
 - **Email:** tomas@digitalspace.name  
 - **Phone:** +420 731 122 800  
-- **Portfolio:** https://tomas.digitalspace.name  
+- **Portfolio:** https://digitalspace.name  
 - **GitHub:** https://github.com/tomasmark79  
 
 ---
 
 ## Professional Summary
 
-Versatile IT Administrator, Software Developer, and Automation Engineer with 20+ years of hands-on experience across enterprise IT infrastructure, Linux and Windows administration, software development, and workflow automation. Experienced in managing datacenter VM reconstructions, application migrations, and L1/L2 infrastructure operations (including Daimler Truck ČR and BBH Law Firm), designing and operating embedded Linux solutions for network, hosting, and monitoring infrastructure (NixOS, Prometheus, Grafana, ISPConfig), as well as building open-source Linux tools, C++20+ applications, API integrations, and desktop extensions for GNOME and Noctalia. Combines practical system-level troubleshooting with modern AI-assisted software engineering and active use of AI agents.
+Versatile IT Systems Administrator, Infrastructure & Automation Engineer, and Software Developer with 20+ years of hands-on experience spanning enterprise IT operations, declarative Linux infrastructure, full-stack/desktop/embedded software development, and modern AI-agent engineering.
+
+In enterprise environments (including Daimler Truck ČR, BBH Law Firm, and EPT Connector), I have managed Windows and Linux infrastructure (L1/L2), datacenter VM server reconstructions, application and information-system migrations, PBX telephony, endpoint security, and industrial/production IT. Beyond corporate operations, I design and operate complete self-hosted embedded Linux infrastructure appliances (NixOS on ARM, Prometheus, Grafana, ISPConfig, WireGuard, automated backups) and build open-source software across C++20+, Python, TypeScript/JavaScript, Rust, Luau, and Nix — from GNOME and Noctalia desktop extensions (9,000+ downloads) and cross-browser extensions to local LLM translation services, audio plugins, and multi-agent AI workflows.
 
 ---
 
 ## Core Competencies & Experience
 
-### Software Development
-- Practical experience designing, building, and maintaining diverse software projects across desktop, server, and CLI environments
-- Active use of AI agents and agentic workflows throughout the software lifecycle — architecture design, implementation, testing, debugging, and technical documentation
-- Development of desktop extensions and plugins for **GNOME** (9,000+ combined downloads on extensions.gnome.org) and **Noctalia**
-- Software development for embedded devices and cross-platform C++20+ projects
-- Design and delivery of practical technical solutions, including API integrations, local LLM/Ollama services, audio plugins (VST3/CLAP), VBA reporting tools, and relational database modules
+### Linux, Declarative Infrastructure & Operations
+- **Declarative Linux & NixOS:** Designing and maintaining reproducible workstation and server configurations with **NixOS** and **Nix Flakes** (multi-host provisioning, diff/verify/apply workflows, remote build offloading, pinned inputs).
+- **Embedded Network & Infrastructure Appliance:** Architecture and production operation of a comprehensive embedded Linux solution (ARM / Raspberry Pi + NixOS) covering gateway/routing, AdGuard DNS/DHCP, WireGuard VPN, HTTPS reverse proxying, `systemd-nspawn` containers, custom C/shell e-Ink status display, and tested disaster recovery.
+- **Observability, Hosting & Security:** Infrastructure monitoring and alerting with **Prometheus** and **Grafana** (custom dashboards, alert rules, notifications); web, mail, DNS, and SSL/TLS hosting administration via **ISPConfig** (Postfix/TLS hardening, Rspamd); external port/service security auditing; snapshot-based full-metadata backup automation.
+- **Enterprise IT & Datacenter Operations:** Server auditing, VM server reconstruction in datacenters, application and IS migrations (including Praetor), Windows Client/Server administration (L1/L2), PBX/telephony and endpoint management, industrial thermal printing systems, and production-floor terminals.
+- **Systems & Network Diagnostics:** Deep root-cause troubleshooting across networking, storage, and hardware (`tcpdump`, `mtr`, `dig`, `iperf3`, `ethtool`, `iostat`, `smartctl`, `journalctl`, `systemd`, PXE/network boot, CPU power-profile tuning).
 
-### Linux & Infrastructure Administration
-- Administration, configuration, and automation of Linux systems (including declarative infrastructure with NixOS)
-- Design and operation of a comprehensive embedded Linux solution for managing network resources, infrastructure, and services — gateway/routing, DNS/DHCP, WireGuard VPN, HTTPS reverse proxying, `systemd-nspawn` containers, and automated backups with tested recovery procedures
-- Infrastructure monitoring, observability, and alerting using **Prometheus** and **Grafana** (custom dashboards, alert rules, notifications)
-- Web, mail, DNS, and SSL/TLS hosting administration via **ISPConfig** (including Postfix/TLS hardening and containerized deployments)
-- Infrastructure automation and elimination of repetitive operational tasks
-- Integration of heterogeneous systems, services, and APIs
-- Solid practical experience in enterprise Microsoft / Windows environments (L1/L2 support, MS Office, Windows infrastructure)
-- Server auditing, VM reconstruction in datacenters, application migrations, diagnostics, and root-cause troubleshooting
+### Software Development & Cross-Platform Ecosystem
+- **Systems, CLI & Native Applications:** Cross-platform **C++20+** and **C** development (CMake, Meson, Make, reusable project templates), enhanced terminal tooling (Midnight Commander fork/extensions), and **Rust** desktop utilities.
+- **Desktop Environments & Wayland:** Development of published **GNOME Shell Extensions** (GJS / GTK, 9,000+ combined downloads on extensions.gnome.org, custom extension orchestration, multi-monitor persistence, shaders), **Noctalia Shell** plugins in **Luau**, Wayland portal & input-automation integrations (`dotool`, `wtype`, IPC), and custom Linux keyboard layouts.
+- **Browser, Email & Web Development:** Cross-browser and email extensions (WebExtensions API for Chrome, Firefox, Thunderbird, Safari, Epiphany); full-stack web projects with **PHP 8 / Laravel / Livewire**, HTML5/CSS3, Tailwind CSS, Vite, React/Next.js, OSRM routing backends, and **Playwright** E2E testing.
+- **Mobile, Audio & Bots:** **Android** apps and home-screen widgets (Kotlin / Java, Gradle); **VST3 / CLAP** audio plugins (C++ / JUCE) and DAW controller scripts (Bitwig Studio); automation bots for Discord, Matrix, WhatsApp, and GitHub; MS Office VBA reporting tools and relational database modules.
 
-### Automation & Technical Solutions
-- Workflow and operational process automation (backup tooling, scripting, deployment helpers)
-- Simplifying and optimizing technical processes and improving end-user experience
-- Testing, debugging, verification, and quality assurance
-- Authoring clear technical documentation and operational runbooks
-- Industrial hardware and thermal printing hardware/software administration
+### AI Engineering, Agents & Workflow Automation
+- **Active Use of AI Agents:** Daily hands-on work with AI coding agents and agentic workflows across architecture design, implementation, refactoring, testing, debugging, and technical documentation — building on a solid foundation of pre-AI traditional software engineering.
+- **Agent Ecosystem & MCP:** Designing shared cross-tool AI configurations (rules, reusable skills, hooks, and **MCP — Model Context Protocol** server integrations) and leveraging reverse-engineering/analysis tooling for complex diagnostics.
+- **Local LLM & Voice Services:** Building and operating self-hosted **Ollama** / `llama.cpp` services (including an asynchronous Python translation API with automatic language detection feeding desktop, browser, and email clients), plus Speech-to-Text (STT) and Edge TTS tooling.
+- **Process Optimization:** Eliminating repetitive operational tasks through scripting, CI/CD pipelines (GitHub Actions), verification harnesses, and clear operational runbooks.
 
 ### Additional Professional Background
-- Warehouse management, logistics operations, and claims evaluation (Amazon, EPT Connector)
-- Practical application of AI and AI agents for solving complex technical and engineering tasks
-- Knowledge sharing, technical mentoring, and helping students resolve IT and programming challenges
+- Warehouse management, end-to-end logistics operations, team/warehouse leadership, and high-volume claims evaluation and classification (Amazon, EPT Connector).
+- Computer hardware and mobile device servicing, sales, and customer technical consulting.
+- Knowledge sharing, technical mentoring, and helping students solve IT and programming challenges.
 
 ---
 
 ## Technical Skills (Keyword Summary)
 
-- **Operating Systems & Infrastructure:** Linux (NixOS, Debian, Fedora), Embedded Linux (ARM / Raspberry Pi), Windows (Client/Server), `systemd` / `systemd-nspawn` Containers, Docker & Docker Compose, Virtual Machines (VM Reconstruction), Datacenter & Application Migrations, Server Auditing, L1/L2 IT Support
-- **Networking, Monitoring & Hosting:** Prometheus, Grafana (Dashboards & Alerting), ISPConfig, WireGuard VPN, AdGuard / DNS / DHCP, HTTPS Reverse Proxy, Postfix / TLS Mail Hardening, Network & System Diagnostics (`tcpdump`, `mtr`, `dig`, `iperf3`, `ethtool`, `iostat`, `smartctl`), Snapshot-Based Backups & Disaster Recovery
+- **Operating Systems & Infrastructure:** Linux (NixOS, Debian, Fedora), Embedded Linux (ARM / Raspberry Pi), Windows (Client/Server), `systemd` / `systemd-nspawn` Containers, Docker & Docker Compose, Virtual Machines (VM Reconstruction), Datacenter & Application Migrations, Server Auditing, PXE / Network Boot, L1/L2 IT Support
+- **Networking, Monitoring & Hosting:** Prometheus, Grafana (Dashboards & Alerting), ISPConfig, WireGuard VPN, AdGuard / DNS / DHCP, HTTPS Reverse Proxy, Postfix / TLS Mail Hardening, Rspamd, PBX / Telephony, Network & System Diagnostics (`tcpdump`, `mtr`, `dig`, `iperf3`, `ethtool`, `iostat`, `smartctl`), Snapshot-Based Backups & Disaster Recovery
 - **Programming & Scripting:** C++ (C++20+), C, Python, JavaScript / TypeScript, Luau, Nix (Flakes), Bash / Shell Scripting, PowerShell, VBA (MS Office), SQL / Relational Databases
-- **Build Systems, CI/CD & Quality:** Nix Flakes, CMake, Meson, Make, Git, GitHub Actions (CI/CD), Playwright (E2E Testing), ESLint / Prettier
-- **Desktop, Web & Ecosystem:** GNOME Shell Extensions (GJS / GTK), Noctalia (Luau), Browser & Email Extensions (WebExtensions API), Embedded / Hardware (Raspberry Pi, e-Ink / SPI / GPIO, Network Boot), Audio Plugins (JUCE, VST3, CLAP), Web (HTML5, CSS3, Tailwind CSS, Vite)
-- **Automation, AI & Integrations:** AI Agents & Agentic Workflows, MCP (Model Context Protocol), Ollama / Local LLMs (`llama.cpp`), REST & Async API Integrations, Discord / Matrix Bots, TTS / Speech-to-Text Tooling, UML, GoF Design Patterns, SOLID Principles, Praetor IS, Industrial & Thermal Printing Systems
-- **Additional Technologies (Hands-On Project Exposure):** Rust (Cargo), PHP (Laravel / Livewire), Kotlin & Java (Android Apps / Widgets, Gradle), React, Electron, Emscripten / WebAssembly, OSRM Routing Backend, Security & Port Auditing
+- **Build Systems, CI/CD & Quality:** Nix Flakes, CMake, Meson, Make, Cargo, Gradle, Git, GitHub Actions (CI/CD), Playwright (E2E Testing), ESLint / Prettier
+- **Desktop, Web & Ecosystem:** Wayland / Portals, GNOME Shell Extensions (GJS / GTK), Noctalia Shell Plugins (Luau), Browser & Email Extensions (WebExtensions API), Embedded / Hardware (Raspberry Pi, e-Ink / SPI / GPIO / WiringPi), Audio Plugins (JUCE, VST3, CLAP, Bitwig), Web (HTML5, CSS3, Tailwind CSS, Vite)
+- **AI, Automation & Integrations:** AI Agents & Agentic Workflows, MCP (Model Context Protocol), Ollama / Local LLMs (`llama.cpp`), Async & REST API Integrations, Speech-to-Text / Edge TTS, Discord / Matrix / WhatsApp Bots, UML, GoF Design Patterns, SOLID Principles, Praetor IS, Industrial & Thermal Printing Systems
+- **Additional Technologies (Hands-On Project Exposure):** Rust (Cargo), PHP 8 (Laravel / Livewire), Kotlin & Java (Android Apps & Widgets), React / Next.js, Electron, Emscripten / WebAssembly, OSRM Routing Backend, Security & Port Auditing, Reverse Engineering Tooling
 
 ---
 
