@@ -88,10 +88,10 @@ Versatile IT Administrator, Software Developer, and Automation Engineer with 20+
 
 ## Certifications & Technical Training
 
-- **GoF Design Patterns** — itnetwork.cz (2025)
-- **JavaScript Fundamentals** — itnetwork.cz (2024)
-- **UML Modeling** — itnetwork.cz (2024)
-- **Software Design Best Practices (SOLID, SRP, SoC)** — itnetwork.cz (2024)
-- **Object-Oriented Programming in C++ & C++ Fundamentals** — itnetwork.cz (2024)
-- **Introduction to OpenShift Applications (DO101)** — Red Hat (2020)
-- **Practical Microsoft Excel** — VUJO s.r.o. (2010)
+- [**GoF Design Patterns**](https://github.com/tomasmark79/tomasmark79/blob/main/curses/Certifikat_Navrhove_vzory_GoF.pdf) (2025)
+- [**JavaScript Fundamentals**](https://github.com/tomasmark79/tomasmark79/blob/main/curses/Certifikat_Zakladni_konstrukce_jazyka_JavaScript.pdf) (2024)
+- [**UML Modeling**](https://github.com/tomasmark79/tomasmark79/blob/main/curses/Certifikat_UML.pdf) (2024)
+- [**Software Design Best Practices (SOLID, SRP, SoC)**](https://github.com/tomasmark79/tomasmark79/blob/main/curses/Certifikat_Best_practices_pro_navrh_softwaru.pdf) (2024)
+- [**Object-Oriented Programming in C++**](https://github.com/tomasmark79/tomasmark79/blob/main/curses/Certifikat_Objektove_orientovane_programovani_v_C.pdf) & [**C++ Fundamentals**](https://github.com/tomasmark79/tomasmark79/blob/main/curses/Certifikat_Zakladni_konstrukce_jazyka_C.pdf) (2024)
+- [**Introduction to OpenShift Applications (DO101)**](https://github.com/tomasmark79/tomasmark79/blob/main/curses/Certificate%20of%20Attendance%20%28DO101-4.2%29%20-%20Tom%C3%A1%C5%A1%20Mark.pdf) — Red Hat (2020)
+- [**Practical Microsoft Excel**](https://github.com/tomasmark79/tomasmark79/blob/main/curses/Certifik%C3%A1t_Mark_%C5%A1kolen%C3%AD_Excel.pdf) (2010)
