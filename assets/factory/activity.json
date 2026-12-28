@@ -1,30 +1,30 @@
 {
   "schema_version": 1,
   "owner": "tomasmark79",
-  "start": "2026-11-28",
-  "end": "2026-12-27",
+  "start": "2026-11-29",
+  "end": "2026-12-28",
   "metric": "indexed authored commits in public owned repositories",
-  "total_commits": 143,
+  "total_commits": 170,
   "repositories": [
     {
       "name": "nixberry",
-      "commits": 111
+      "commits": 116
     },
     {
       "name": "auto-layout",
       "commits": 22
     },
     {
-      "name": "speech-to-text",
-      "commits": 7
+      "name": "TranslatePlaceNoct",
+      "commits": 11
     },
     {
       "name": "nixoncpp",
-      "commits": 3
+      "commits": 8
     },
     {
-      "name": "xdg-desktop-portal-umbriel",
-      "commits": 0
+      "name": "speech-to-text",
+      "commits": 7
     }
   ]
 }
