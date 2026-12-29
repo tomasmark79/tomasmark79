@@ -1,18 +1,18 @@
 {
   "schema_version": 1,
   "owner": "tomasmark79",
-  "start": "2026-11-29",
-  "end": "2026-12-28",
+  "start": "2026-11-30",
+  "end": "2026-12-29",
   "metric": "indexed authored commits in public owned repositories",
-  "total_commits": 170,
+  "total_commits": 154,
   "repositories": [
     {
       "name": "nixberry",
-      "commits": 116
+      "commits": 99
     },
     {
       "name": "auto-layout",
-      "commits": 22
+      "commits": 23
     },
     {
       "name": "TranslatePlaceNoct",
