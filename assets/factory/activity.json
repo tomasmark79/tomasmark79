@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "owner": "tomasmark79",
-  "start": "2026-11-30",
-  "end": "2026-12-29",
+  "start": "2026-12-01",
+  "end": "2026-12-30",
   "metric": "indexed authored commits in public owned repositories",
-  "total_commits": 154,
+  "total_commits": 136,
   "repositories": [
     {
       "name": "nixberry",
-      "commits": 99
+      "commits": 81
     },
     {
       "name": "auto-layout",
