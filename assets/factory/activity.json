@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "owner": "tomasmark79",
-  "start": "2026-12-01",
-  "end": "2026-12-30",
+  "start": "2026-12-02",
+  "end": "2026-12-31",
   "metric": "indexed authored commits in public owned repositories",
-  "total_commits": 136,
+  "total_commits": 122,
   "repositories": [
     {
       "name": "nixberry",
-      "commits": 81
+      "commits": 70
     },
     {
       "name": "auto-layout",
@@ -19,12 +19,12 @@
       "commits": 11
     },
     {
-      "name": "nixoncpp",
-      "commits": 8
-    },
-    {
       "name": "speech-to-text",
       "commits": 7
+    },
+    {
+      "name": "nixoncpp",
+      "commits": 5
     }
   ]
 }
